@@ -1,0 +1,23 @@
+# Operating-system and editor files
+.DS_Store
+*.tmp
+*.bak
+*.swp
+
+# Local configuration and secrets
+.local/
+.env
+.env.*
+!.env.example
+
+# Manuscript and other research working files
+*.docx
+*.pdf
+*_context_brief.md
+*context_brief*.md
+manuscript_context_briefs/
+working_manuscripts/
+manuscript-revisions/
+/Manuscript*
+/manuscript*
+/修-Manuscript*
